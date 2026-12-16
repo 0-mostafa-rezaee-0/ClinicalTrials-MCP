@@ -144,6 +144,7 @@ A separate **live smoke test** ([`eval/live_smoke.py`](eval/live_smoke.py)) asks
 
 ```text
 ClinicalTrials-MCP/
+├── api/index.py             # Vercel entry point (serves the web app as one Python function)
 ├── src/trials_mcp/          # the package: API client, MCP server, agent, web app
 │   ├── client.py            # ClinicalTrials.gov API v2 client (live or offline sample data)
 │   ├── models.py            # Pydantic models: small, typed tool outputs
@@ -157,6 +158,7 @@ ClinicalTrials-MCP/
 ├── examples/                # MCP client config example
 ├── docs/                    # design notes
 ├── .github/workflows/       # CI
+├── requirements.txt         # runtime pins, used by Vercel
 └── pyproject.toml           # package, pinned dependencies, CLI entry points
 ```
 
