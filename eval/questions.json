@@ -1,0 +1,17 @@
+[
+  {"question": "Recruiting phase 3 asthma trials in Ohio?", "tools": ["search_trials", "get_trial"], "cites": ["NCT99000001"]},
+  {"question": "Which asthma studies are recruiting near Columbus?", "tools": ["search_trials", "get_trial"], "cites": ["NCT99000002"]},
+  {"question": "Completed asthma trials", "tools": ["search_trials", "get_trial"], "cites": ["NCT99000004"]},
+  {"question": "Type 2 diabetes trials in Toledo", "tools": ["search_trials", "get_trial"], "cites": ["NCT99000005"]},
+  {"question": "Not yet recruiting type 2 diabetes studies", "tools": ["search_trials", "get_trial"], "cites": ["NCT99000006"]},
+  {"question": "Breast cancer trials in Toronto", "tools": ["search_trials", "get_trial"], "cites": ["NCT99000008"]},
+  {"question": "Recruiting phase II migraine trials", "tools": ["search_trials", "get_trial"], "cites": ["NCT99000010"]},
+  {"question": "Phase 4 migraine trials in Berlin", "tools": ["search_trials", "search_trials", "get_trial"], "cites": ["NCT99000010"]},
+  {"question": "Hypertension trials in Cleveland", "tools": ["search_trials", "get_trial"], "cites": ["NCT99000011"]},
+  {"question": "Long COVID trials in Toronto", "tools": ["search_trials", "search_trials", "get_trial"], "cites": ["NCT99000012"]},
+  {"question": "How many type 2 diabetes trials are there by phase?", "tools": ["trial_stats"], "cites": []},
+  {"question": "Asthma trial count in Ohio", "tools": ["trial_stats"], "cites": []},
+  {"question": "What are the eligibility criteria for NCT99000005?", "tools": ["get_trial"], "cites": ["NCT99000005"]},
+  {"question": "Tell me about nct99000008", "tools": ["get_trial"], "cites": ["NCT99000008"]},
+  {"question": "Psoriasis trials in Ohio", "tools": ["search_trials", "search_trials", "search_trials"], "cites": []}
+]
