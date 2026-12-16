@@ -1,0 +1,848 @@
+{
+ "studies": [
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT99000001",
+     "briefTitle": "Inhaled Budesonide-Formoterol as Needed in Mild Asthma (Sample)"
+    },
+    "statusModule": {
+     "overallStatus": "RECRUITING",
+     "startDateStruct": {
+      "date": "2026-03"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Sample Lakes Medical Center"
+     }
+    },
+    "descriptionModule": {
+     "briefSummary": "Fictional sample record for offline tests. It describes a study of budesonide-formoterol inhaler for asthma."
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Asthma"
+     ]
+    },
+    "designModule": {
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 420
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "Budesonide-formoterol inhaler"
+      }
+     ]
+    },
+    "outcomesModule": {
+     "primaryOutcomes": [
+      {
+       "measure": "Severe asthma attacks per year"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "sex": "ALL",
+     "minimumAge": "18 Years",
+     "eligibilityCriteria": "Inclusion Criteria:\n\n* Diagnosis of asthma\n* Able to give consent\n\nExclusion Criteria:\n\n* Pregnancy\n* Taking part in another interventional study",
+     "maximumAge": "65 Years"
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "city": "Toledo",
+       "state": "Ohio",
+       "country": "United States",
+       "facility": "Toledo Sample Site"
+      },
+      {
+       "city": "Cleveland",
+       "state": "Ohio",
+       "country": "United States",
+       "facility": "Cleveland Sample Site"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT99000002",
+     "briefTitle": "School-Based Asthma Coaching for Children (Sample)"
+    },
+    "statusModule": {
+     "overallStatus": "RECRUITING",
+     "startDateStruct": {
+      "date": "2026-01"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Sample Children's Hospital"
+     }
+    },
+    "descriptionModule": {
+     "briefSummary": "Fictional sample record for offline tests. It describes a study of asthma self-management coaching for asthma."
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Asthma",
+      "Pediatric Asthma"
+     ]
+    },
+    "designModule": {
+     "phases": [
+      "NA"
+     ],
+     "enrollmentInfo": {
+      "count": 300
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "BEHAVIORAL",
+       "name": "Asthma self-management coaching"
+      }
+     ]
+    },
+    "outcomesModule": {
+     "primaryOutcomes": [
+      {
+       "measure": "Missed school days"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "sex": "ALL",
+     "minimumAge": "6 Years",
+     "eligibilityCriteria": "Inclusion Criteria:\n\n* Diagnosis of asthma\n* Able to give consent\n\nExclusion Criteria:\n\n* Pregnancy\n* Taking part in another interventional study",
+     "maximumAge": "12 Years"
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "city": "Columbus",
+       "state": "Ohio",
+       "country": "United States",
+       "facility": "Columbus Sample Site"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT99000003",
+     "briefTitle": "Biologic Add-On Therapy in Severe Eosinophilic Asthma (Sample)"
+    },
+    "statusModule": {
+     "overallStatus": "ACTIVE_NOT_RECRUITING",
+     "startDateStruct": {
+      "date": "2025-06"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Sample Respiratory Institute"
+     }
+    },
+    "descriptionModule": {
+     "briefSummary": "Fictional sample record for offline tests. It describes a study of anti-il-5 antibody for severe asthma."
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Severe Asthma"
+     ]
+    },
+    "designModule": {
+     "phases": [
+      "PHASE2"
+     ],
+     "enrollmentInfo": {
+      "count": 150
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "BIOLOGICAL",
+       "name": "Anti-IL-5 antibody"
+      }
+     ]
+    },
+    "outcomesModule": {
+     "primaryOutcomes": [
+      {
+       "measure": "Change in FEV1 at week 24"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "sex": "ALL",
+     "minimumAge": "18 Years",
+     "eligibilityCriteria": "Inclusion Criteria:\n\n* Diagnosis of severe asthma\n* Able to give consent\n\nExclusion Criteria:\n\n* Pregnancy\n* Taking part in another interventional study"
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "city": "Boston",
+       "state": "Massachusetts",
+       "country": "United States",
+       "facility": "Boston Sample Site"
+      },
+      {
+       "city": "Toronto",
+       "state": "Ontario",
+       "country": "Canada",
+       "facility": "Toronto Sample Site"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT99000004",
+     "briefTitle": "Air Purifiers and Asthma Control at Home (Sample)"
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2023-09"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Sample Public Health Lab"
+     }
+    },
+    "descriptionModule": {
+     "briefSummary": "Fictional sample record for offline tests. It describes a study of hepa air purifier for asthma."
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Asthma"
+     ]
+    },
+    "designModule": {
+     "phases": [
+      "NA"
+     ],
+     "enrollmentInfo": {
+      "count": 210
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "DEVICE",
+       "name": "HEPA air purifier"
+      }
+     ]
+    },
+    "outcomesModule": {
+     "primaryOutcomes": [
+      {
+       "measure": "Asthma Control Test score"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "sex": "ALL",
+     "minimumAge": "12 Years",
+     "eligibilityCriteria": "Inclusion Criteria:\n\n* Diagnosis of asthma\n* Able to give consent\n\nExclusion Criteria:\n\n* Pregnancy\n* Taking part in another interventional study"
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "city": "Houston",
+       "state": "Texas",
+       "country": "United States",
+       "facility": "Houston Sample Site"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT99000005",
+     "briefTitle": "Once-Weekly GLP-1 Agonist Versus Daily Basal Insulin in Type 2 Diabetes (Sample)"
+    },
+    "statusModule": {
+     "overallStatus": "RECRUITING",
+     "startDateStruct": {
+      "date": "2026-02"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Sample Metabolic Research Group"
+     }
+    },
+    "descriptionModule": {
+     "briefSummary": "Fictional sample record for offline tests. It describes a study of glp-1 receptor agonist for type 2 diabetes."
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Type 2 Diabetes"
+     ]
+    },
+    "designModule": {
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 640
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "GLP-1 receptor agonist"
+      }
+     ]
+    },
+    "outcomesModule": {
+     "primaryOutcomes": [
+      {
+       "measure": "Change in HbA1c at week 26"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "sex": "ALL",
+     "minimumAge": "18 Years",
+     "eligibilityCriteria": "Inclusion Criteria:\n\n* Diagnosis of type 2 diabetes\n* Able to give consent\n\nExclusion Criteria:\n\n* Pregnancy\n* Taking part in another interventional study",
+     "maximumAge": "75 Years"
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "city": "Toledo",
+       "state": "Ohio",
+       "country": "United States",
+       "facility": "Toledo Sample Site"
+      },
+      {
+       "city": "Houston",
+       "state": "Texas",
+       "country": "United States",
+       "facility": "Houston Sample Site"
+      },
+      {
+       "city": "Berlin",
+       "country": "Germany",
+       "facility": "Berlin Sample Site"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT99000006",
+     "briefTitle": "Text-Message Coaching for Glucose Control in Type 2 Diabetes (Sample)"
+    },
+    "statusModule": {
+     "overallStatus": "NOT_YET_RECRUITING",
+     "startDateStruct": {
+      "date": "2027-01"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Sample Community Health Network"
+     }
+    },
+    "descriptionModule": {
+     "briefSummary": "Fictional sample record for offline tests. It describes a study of daily text-message coaching for type 2 diabetes."
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Type 2 Diabetes"
+     ]
+    },
+    "designModule": {
+     "phases": [
+      "NA"
+     ],
+     "enrollmentInfo": {
+      "count": 500
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "BEHAVIORAL",
+       "name": "Daily text-message coaching"
+      }
+     ]
+    },
+    "outcomesModule": {
+     "primaryOutcomes": [
+      {
+       "measure": "Change in HbA1c at month 6"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "sex": "ALL",
+     "minimumAge": "21 Years",
+     "eligibilityCriteria": "Inclusion Criteria:\n\n* Diagnosis of type 2 diabetes\n* Able to give consent\n\nExclusion Criteria:\n\n* Pregnancy\n* Taking part in another interventional study"
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "city": "Cleveland",
+       "state": "Ohio",
+       "country": "United States",
+       "facility": "Cleveland Sample Site"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT99000007",
+     "briefTitle": "Continuous Glucose Monitoring in Newly Diagnosed Type 2 Diabetes (Sample)"
+    },
+    "statusModule": {
+     "overallStatus": "COMPLETED",
+     "startDateStruct": {
+      "date": "2022-05"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Sample University Hospital"
+     }
+    },
+    "descriptionModule": {
+     "briefSummary": "Fictional sample record for offline tests. It describes a study of continuous glucose monitor for type 2 diabetes."
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Type 2 Diabetes"
+     ]
+    },
+    "designModule": {
+     "phases": [
+      "PHASE4"
+     ],
+     "enrollmentInfo": {
+      "count": 180
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "DEVICE",
+       "name": "Continuous glucose monitor"
+      }
+     ]
+    },
+    "outcomesModule": {
+     "primaryOutcomes": [
+      {
+       "measure": "Time in glucose range"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "sex": "ALL",
+     "minimumAge": "18 Years",
+     "eligibilityCriteria": "Inclusion Criteria:\n\n* Diagnosis of type 2 diabetes\n* Able to give consent\n\nExclusion Criteria:\n\n* Pregnancy\n* Taking part in another interventional study"
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "city": "London",
+       "country": "United Kingdom",
+       "facility": "London Sample Site"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT99000008",
+     "briefTitle": "Low-Dose Radiotherapy Schedule After Breast-Conserving Surgery (Sample)"
+    },
+    "statusModule": {
+     "overallStatus": "RECRUITING",
+     "startDateStruct": {
+      "date": "2025-11"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Sample Cancer Alliance"
+     }
+    },
+    "descriptionModule": {
+     "briefSummary": "Fictional sample record for offline tests. It describes a study of five-fraction radiotherapy for breast cancer."
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Breast Cancer"
+     ]
+    },
+    "designModule": {
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 900
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "RADIATION",
+       "name": "Five-fraction radiotherapy"
+      }
+     ]
+    },
+    "outcomesModule": {
+     "primaryOutcomes": [
+      {
+       "measure": "Local recurrence at 5 years"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "sex": "ALL",
+     "minimumAge": "40 Years",
+     "eligibilityCriteria": "Inclusion Criteria:\n\n* Diagnosis of breast cancer\n* Able to give consent\n\nExclusion Criteria:\n\n* Pregnancy\n* Taking part in another interventional study"
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "city": "Boston",
+       "state": "Massachusetts",
+       "country": "United States",
+       "facility": "Boston Sample Site"
+      },
+      {
+       "city": "Toronto",
+       "state": "Ontario",
+       "country": "Canada",
+       "facility": "Toronto Sample Site"
+      },
+      {
+       "city": "London",
+       "country": "United Kingdom",
+       "facility": "London Sample Site"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT99000009",
+     "briefTitle": "Exercise Program During Chemotherapy for Early Breast Cancer (Sample)"
+    },
+    "statusModule": {
+     "overallStatus": "RECRUITING",
+     "startDateStruct": {
+      "date": "2026-04"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Sample Cancer Alliance"
+     }
+    },
+    "descriptionModule": {
+     "briefSummary": "Fictional sample record for offline tests. It describes a study of supervised exercise program for breast cancer."
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Breast Cancer"
+     ]
+    },
+    "designModule": {
+     "phases": [
+      "NA"
+     ],
+     "enrollmentInfo": {
+      "count": 260
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "BEHAVIORAL",
+       "name": "Supervised exercise program"
+      }
+     ]
+    },
+    "outcomesModule": {
+     "primaryOutcomes": [
+      {
+       "measure": "Fatigue score at week 12"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "sex": "ALL",
+     "minimumAge": "18 Years",
+     "eligibilityCriteria": "Inclusion Criteria:\n\n* Diagnosis of breast cancer\n* Able to give consent\n\nExclusion Criteria:\n\n* Pregnancy\n* Taking part in another interventional study"
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "city": "Columbus",
+       "state": "Ohio",
+       "country": "United States",
+       "facility": "Columbus Sample Site"
+      },
+      {
+       "city": "Toledo",
+       "state": "Ohio",
+       "country": "United States",
+       "facility": "Toledo Sample Site"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT99000010",
+     "briefTitle": "Preventive Nerve-Block Injection for Chronic Migraine (Sample)"
+    },
+    "statusModule": {
+     "overallStatus": "RECRUITING",
+     "startDateStruct": {
+      "date": "2026-05"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Sample Neurology Partners"
+     }
+    },
+    "descriptionModule": {
+     "briefSummary": "Fictional sample record for offline tests. It describes a study of occipital nerve block for migraine."
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Migraine",
+      "Chronic Migraine"
+     ]
+    },
+    "designModule": {
+     "phases": [
+      "PHASE2"
+     ],
+     "enrollmentInfo": {
+      "count": 120
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "PROCEDURE",
+       "name": "Occipital nerve block"
+      }
+     ]
+    },
+    "outcomesModule": {
+     "primaryOutcomes": [
+      {
+       "measure": "Monthly migraine days"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "sex": "ALL",
+     "minimumAge": "18 Years",
+     "eligibilityCriteria": "Inclusion Criteria:\n\n* Diagnosis of migraine\n* Able to give consent\n\nExclusion Criteria:\n\n* Pregnancy\n* Taking part in another interventional study",
+     "maximumAge": "60 Years"
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "city": "Berlin",
+       "country": "Germany",
+       "facility": "Berlin Sample Site"
+      },
+      {
+       "city": "Houston",
+       "state": "Texas",
+       "country": "United States",
+       "facility": "Houston Sample Site"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT99000011",
+     "briefTitle": "Home Blood Pressure Telemonitoring With Pharmacist Follow-Up (Sample)"
+    },
+    "statusModule": {
+     "overallStatus": "RECRUITING",
+     "startDateStruct": {
+      "date": "2026-06"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Sample Community Health Network"
+     }
+    },
+    "descriptionModule": {
+     "briefSummary": "Fictional sample record for offline tests. It describes a study of pharmacist-led telemonitoring for hypertension."
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Hypertension"
+     ]
+    },
+    "designModule": {
+     "phases": [
+      "NA"
+     ],
+     "enrollmentInfo": {
+      "count": 450
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "OTHER",
+       "name": "Pharmacist-led telemonitoring"
+      }
+     ]
+    },
+    "outcomesModule": {
+     "primaryOutcomes": [
+      {
+       "measure": "Systolic blood pressure at month 12"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "sex": "ALL",
+     "minimumAge": "30 Years",
+     "eligibilityCriteria": "Inclusion Criteria:\n\n* Diagnosis of hypertension\n* Able to give consent\n\nExclusion Criteria:\n\n* Pregnancy\n* Taking part in another interventional study",
+     "maximumAge": "80 Years"
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "city": "Toledo",
+       "state": "Ohio",
+       "country": "United States",
+       "facility": "Toledo Sample Site"
+      },
+      {
+       "city": "Cleveland",
+       "state": "Ohio",
+       "country": "United States",
+       "facility": "Cleveland Sample Site"
+      },
+      {
+       "city": "Columbus",
+       "state": "Ohio",
+       "country": "United States",
+       "facility": "Columbus Sample Site"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT99000012",
+     "briefTitle": "Graded Activity Rehabilitation for Long COVID Fatigue (Sample)"
+    },
+    "statusModule": {
+     "overallStatus": "ENROLLING_BY_INVITATION",
+     "startDateStruct": {
+      "date": "2026-02"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Sample Rehabilitation Institute"
+     }
+    },
+    "descriptionModule": {
+     "briefSummary": "Fictional sample record for offline tests. It describes a study of graded activity program for long covid."
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Long COVID",
+      "Post-Acute COVID-19 Syndrome"
+     ]
+    },
+    "designModule": {
+     "phases": [
+      "NA"
+     ],
+     "enrollmentInfo": {
+      "count": 90
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "BEHAVIORAL",
+       "name": "Graded activity program"
+      }
+     ]
+    },
+    "outcomesModule": {
+     "primaryOutcomes": [
+      {
+       "measure": "Fatigue severity at week 16"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "sex": "ALL",
+     "minimumAge": "18 Years",
+     "eligibilityCriteria": "Inclusion Criteria:\n\n* Diagnosis of long covid\n* Able to give consent\n\nExclusion Criteria:\n\n* Pregnancy\n* Taking part in another interventional study"
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "city": "Toronto",
+       "state": "Ontario",
+       "country": "Canada",
+       "facility": "Toronto Sample Site"
+      }
+     ]
+    }
+   }
+  }
+ ]
+}
