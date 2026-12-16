@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "clinical-trials": {
+      "command": "/full/path/to/ClinicalTrials-MCP/.venv/bin/python",
+      "args": ["-m", "trials_mcp.server"]
+    }
+  }
+}
