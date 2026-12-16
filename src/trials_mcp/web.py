@@ -9,7 +9,7 @@ Run:
 
 from pathlib import Path
 
-from fastapi import FastAPI, HTTPException
+from fastapi import FastAPI, HTTPException, Query
 from fastapi.responses import FileResponse
 from pydantic import BaseModel, Field
 
@@ -38,6 +38,12 @@ async def ask(req: AskRequest) -> dict:
             return (await agent.ask(req.question)).to_dict()
     except Exception as exc:  # keep the page usable when the registry is down
         raise HTTPException(status_code=502, detail=f"Agent failed: {exc}") from exc
+
+
+@app.get("/api/ask")
+async def ask_get(question: str = Query(min_length=3, max_length=300)) -> dict:
+    """Same as POST, so a question can be shared as a link: /api/ask?question=asthma+trials+in+Ohio"""
+    return await ask(AskRequest(question=question))
 
 
 @app.get("/")

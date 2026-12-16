@@ -4,7 +4,7 @@
 
 | Job | Steps |
 |---|---|
-| **Tests + evaluation gate** | install the package, run `pytest` (33 offline tests including the evaluation gate), publish the evaluation table to the run summary, run the agent end to end over stdio MCP |
+| **Tests + evaluation gate** | install the package, run `pytest` (34 offline tests including the evaluation gate), publish the evaluation table to the run summary, run the agent end to end over stdio MCP |
 | **Live smoke test** | ask the real ClinicalTrials.gov registry a few questions; marked `continue-on-error` so a registry outage never blocks a merge |
 
 No secrets or API keys are needed.

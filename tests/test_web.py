@@ -17,8 +17,15 @@ def test_ask_returns_answer_and_steps():
     assert body["steps"][0]["tool"] == "search_trials"
 
 
+def test_ask_by_link_matches_post():
+    r = web.get("/api/ask", params={"question": "Breast cancer trials in Toronto"})
+    assert r.status_code == 200
+    assert r.json()["citations"] == ["NCT99000008"]
+
+
 def test_ask_validates_input():
     assert web.post("/api/ask", json={"question": "x"}).status_code == 422
+    assert web.get("/api/ask", params={"question": "x"}).status_code == 422
 
 
 def test_page_is_served():

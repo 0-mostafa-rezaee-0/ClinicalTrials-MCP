@@ -6,11 +6,13 @@
 </p>
 
 <p align="center">
-  <img alt="tests" src="https://img.shields.io/badge/tests-33%20passing-2E7D32">
+  <img alt="tests" src="https://img.shields.io/badge/tests-34%20passing-2E7D32">
   <img alt="eval" src="https://img.shields.io/badge/tool%20path%20%26%20citations-100%25%20(offline%20set)-2E7D32">
   <img alt="api key" src="https://img.shields.io/badge/API%20key-not%20needed-2E7D32">
   <img alt="license" src="https://img.shields.io/badge/license-MIT-blue">
 </p>
+
+<p align="center"><b>Live demo:</b> <a href="https://clinicaltrials-mcp.vercel.app">clinicaltrials-mcp.vercel.app</a> (free Vercel Hobby plan, live ClinicalTrials.gov data)</p>
 
 <details>
 <summary><b>Table of Contents</b></summary>
@@ -70,7 +72,7 @@ Steps:
 
 Live mode returns real registry data. From the CI live smoke test on 2026-12-16, *"Recruiting asthma trials in Ohio"* found 19 matching trials, listing for example the SMART@Home Feasibility Trial in Cincinnati, Ohio ([NCT06159127](https://clinicaltrials.gov/study/NCT06159127)), with Ohio sites shown first for multi-site trials.
 
-A one-page **web app** (`uvicorn trials_mcp.web:app`) shows the answer with clickable citations and every MCP tool call the agent made.
+A one-page **web app** ([live demo](https://clinicaltrials-mcp.vercel.app), or locally `uvicorn trials_mcp.web:app`) shows the answer with clickable citations and every MCP tool call the agent made.
 
 # 3. How it works
 
@@ -103,7 +105,7 @@ cd ClinicalTrials-MCP
 python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
 pip install -e ".[dev]"
 
-pytest                                                  # 33 tests, offline
+pytest                                                  # 34 tests, offline
 trials-agent --show-steps "Recruiting asthma trials in Ohio"          # live registry
 TRIALS_MCP_OFFLINE=1 trials-agent "Breast cancer trials in Toronto"   # sample data, no internet
 uvicorn trials_mcp.web:app --reload                     # web app at http://127.0.0.1:8000
@@ -150,9 +152,9 @@ ClinicalTrials-MCP/
 │   ├── models.py            # Pydantic models: small, typed tool outputs
 │   ├── server.py            # MCP server with 3 tools (stdio)
 │   ├── agent.py             # plan -> act -> recover -> enrich -> answer, over an MCP client session
-│   ├── web.py               # FastAPI app: /api/ask, /api/health, one HTML page
+│   ├── web.py               # FastAPI app: /api/ask (POST or GET link), /api/health, one HTML page
 │   └── static/index.html    # the page
-├── tests/                   # 33 tests: client, MCP protocol, agent, web, evaluation gate
+├── tests/                   # 34 tests: client, MCP protocol, agent, web, evaluation gate
 │   └── fixtures/            # fictional sample records in the API's JSON shape
 ├── eval/                    # step-by-step evaluation + live smoke test
 ├── examples/                # MCP client config example
@@ -166,7 +168,7 @@ Each folder has its own README.
 
 # 8. Testing and CI
 
-- `pytest` runs 33 tests with no network: the API client (filters, validation, request building, error handling), the MCP layer (tool listing, schemas, calls, errors over the protocol), the agent (planning, recovery, no invented trials), the web app and the evaluation gate.
+- `pytest` runs 34 tests with no network: the API client (filters, validation, request building, error handling), the MCP layer (tool listing, schemas, calls, errors over the protocol), the agent (planning, recovery, no invented trials), the web app and the evaluation gate.
 - GitHub Actions installs the package, runs the tests and the evaluation, publishes the evaluation table in the run summary, and runs the agent end to end over stdio MCP.
 - A second job runs the live smoke test against the real registry (weekly, on push and on demand).
 
