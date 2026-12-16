@@ -1,6 +1,6 @@
 # tests
 
-32 tests, all offline (`conftest.py` sets `TRIALS_MCP_OFFLINE=1`). Run from the repo root with `pytest`.
+33 tests, all offline (`conftest.py` sets `TRIALS_MCP_OFFLINE=1`). Run from the repo root with `pytest`.
 
 | File | What it covers |
 |---|---|

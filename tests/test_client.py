@@ -93,3 +93,16 @@ def test_live_mode_turns_network_errors_into_clear_errors(monkeypatch):
     monkeypatch.setattr(httpx, "get", boom)
     with pytest.raises(TrialsAPIError, match="could not be reached"):
         TrialsClient(offline=False).get("NCT99000001")
+
+
+def test_sites_near_the_requested_place_are_listed_first():
+    locs = [{"city": c, "state": st, "country": "United States"} for c, st in
+            [("Aurora", "Colorado"), ("Chicago", "Illinois"), ("Denver", "Colorado"), ("Austin", "Texas"),
+             ("Miami", "Florida"), ("Cincinnati", "Ohio")]]
+    study = {"protocolSection": {"identificationModule": {"nctId": "NCT99000088", "briefTitle": "x"},
+                                 "contactsLocationsModule": {"locations": locs},
+                                 "armsInterventionsModule": {"interventions": [{"type": "DIAGNOSTIC_TEST", "name": "Breath test"}]}}}
+    from trials_mcp.client import to_summary
+    assert to_summary(study, near="Ohio").locations[0] == "Cincinnati, Ohio, United States"
+    assert "Cincinnati, Ohio, United States" not in to_summary(study).locations  # only first 5 without a place
+    assert to_detail(study).interventions == ["Diagnostic Test: Breath test"]

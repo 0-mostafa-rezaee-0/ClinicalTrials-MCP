@@ -56,8 +56,12 @@ def _locations(study: dict[str, Any]) -> list[str]:
     return out
 
 
-def to_summary(study: dict[str, Any]) -> TrialSummary:
+def to_summary(study: dict[str, Any], near: str | None = None) -> TrialSummary:
+    """near: put sites matching this place first, so a multi-site trial shows the sites the user asked about."""
     ps = study.get("protocolSection", {})
+    locations = _locations(study)
+    if near:
+        locations.sort(key=lambda loc: near.lower() not in loc.lower())
     nct_id = _get(ps, "identificationModule", "nctId", default="")
     return TrialSummary(
         nct_id=nct_id,
@@ -68,7 +72,7 @@ def to_summary(study: dict[str, Any]) -> TrialSummary:
         sponsor=_get(ps, "sponsorCollaboratorsModule", "leadSponsor", "name"),
         enrollment=_get(ps, "designModule", "enrollmentInfo", "count"),
         start_date=_get(ps, "statusModule", "startDateStruct", "date"),
-        locations=_locations(study)[:5],
+        locations=locations[:5],
         url=TRIAL_URL.format(nct_id=nct_id),
     )
 
@@ -82,7 +86,7 @@ def to_detail(study: dict[str, Any]) -> TrialDetail:
         **to_summary(study).model_dump(),
         brief_summary=_get(ps, "descriptionModule", "briefSummary"),
         interventions=[
-            f"{i.get('type', '').title()}: {i.get('name', '')}".strip(": ")
+            f"{i.get('type', '').replace('_', ' ').title()}: {i.get('name', '')}".strip(": ")
             for i in _get(ps, "armsInterventionsModule", "interventions", default=[]) or []
         ],
         primary_outcomes=[o.get("measure", "") for o in _get(ps, "outcomesModule", "primaryOutcomes", default=[]) or []],
@@ -182,7 +186,7 @@ class TrialsClient:
         return SearchResult(
             query={"condition": condition, "location": location, "status": status, "phase": phase, "max_results": limit},
             total=total,
-            trials=[to_summary(s) for s in studies],
+            trials=[to_summary(s, near=location) for s in studies],
         )
 
     def get(self, nct_id: str) -> TrialDetail:
